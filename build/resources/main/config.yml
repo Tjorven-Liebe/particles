@@ -1,0 +1,10 @@
+crate-position:
+  world: "world"
+  x: 100
+  y: 64
+  z: 100
+  x-from: -1
+  x-to: 1
+  z-from: -1
+  z-to: 1
+  rotation-deg: 45
